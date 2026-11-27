@@ -41,7 +41,7 @@ On 10-21 the `forks` field dropped by 528 (35,280 → 34,752). A direct GitHub A
 ## Reproduce it
 
 ```bash
-unzip briefbot-v1.0.2.zip && cd briefbot
+unzip briefbot-v1.0.4.zip && cd briefbot
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 cp validation/real-world.yaml config.yaml   # edit paths/sources as you like
 python run.py -c config.yaml --dry-run      # preview, no messages sent

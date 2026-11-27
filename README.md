@@ -42,6 +42,8 @@ python run.py --config config.yaml --dry-run   # preview in console
 python run.py --config config.yaml --once      # real run
 ```
 
+Requires Python 3.10 or newer.
+
 Full walkthrough incl. Telegram bot setup and free GitHub Actions deployment:
 **[docs/QUICKSTART.md](docs/QUICKSTART.md)**
 

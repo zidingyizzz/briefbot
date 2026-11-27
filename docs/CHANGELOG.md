@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.0.4 (2026-11-27)
+
+The paid kit catches up with the public repository. Existing `config.yaml`
+files from v1.0.3 keep working unchanged.
+
+- **Fix: a flaky feed gets up to two retries with backoff (10s, 20s).** A
+  transient error (timeout, reset, HTTP 429/5xx) no longer counts the source
+  as failed for the day; other 4xx answers are not retried.
+- **Fix: no more fake change alerts when an API renames a field.** In a
+  `static_json` template a missing field renders as `<missing:key>` instead
+  of an empty string; rows whose every template field fails are skipped.
+- **Fix: `static_json` accepts a root array** (`list_path: '.'`).
+- **GitHub Actions workflow:** a scheduled run skips when `config.yaml` is
+  absent, so a fork of the public repo no longer shows failing cron runs;
+  manual and cron runs queue instead of racing on `.state/` writes.
+- **CI matrix:** Python 3.10 and 3.12 (3.9 is end-of-life and no longer in
+  the runner toolcache). QUICKSTART and README now both state Python 3.10+.
+- **Docs:** README gains a FAQ (Actions cache eviction, the 60-day schedule
+  disable, state-loss behavior), a "Written about" section and an honest
+  alternatives list.
+- Test suite: 26 → 37 offline tests.
+
 ## v1.0.3 (2026-11-09)
 
 Security hardening for the open-source release.

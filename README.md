@@ -19,6 +19,7 @@ sources ──▶ state diff ──▶ digest ──▶ channels
 ## Written about
 
 - [I spent a weekend on a bot that turns 40 minutes of feeds into a 40-second digest](https://dev.to/zidingyizzz/i-spent-a-weekend-on-a-bot-that-turns-40-minutes-of-feeds-into-a-40-second-digest-586a) — running BriefBot for free on GitHub Actions in about 5 minutes.
+- [Watching pages that offer nothing but HTML](https://dev.to/zidingyizzz/watching-pages-that-offer-nothing-but-html-1l0j) — tracking a price or stock count on a static page with one CSS selector, `page_select` in 30 lines.
 
 ## Why you'll like it
 
